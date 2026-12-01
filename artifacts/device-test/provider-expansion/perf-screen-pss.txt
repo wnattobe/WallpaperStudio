@@ -1,0 +1,4 @@
+home : TOTAL PSS:   209644            TOTAL RSS:   303900       TOTAL SWAP PSS:      185
+sources : TOTAL PSS:   162540            TOTAL RSS:   248780       TOTAL SWAP PSS:     1727
+daily-wallpaper : TOTAL PSS:   151298            TOTAL RSS:   238028       TOTAL SWAP PSS:     1214
+daily-live : TOTAL PSS:   152065            TOTAL RSS:   239052       TOTAL SWAP PSS:     1214

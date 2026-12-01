@@ -1,0 +1,42 @@
+--------- beginning of main
+11-25 13:26:53.226 20878 20993 I WallpaperStudioQA: rotation_setup enabled=true sources=[met, cleveland, nga, artic, vam, rijks, nasa] categories=[] freq=6 strategy=RANDOM wifi=false
+11-25 13:26:55.329 20878 20982 I RotationPipeline: CONFIG: Ayarlar okundu: 6 saatte bir, Rastgele.
+11-25 13:26:55.334 20878 20982 I RotationPipeline: CONSTRAINTS: A-ƒ kullan-¦labilir.
+11-25 13:26:55.334 20878 20982 I RotationPipeline: SOURCES: Se+ºili kaynaklar: met, cleveland, nga, artic, vam, rijks, nasa
+11-25 13:27:02.125 20878 20982 I RotationPipeline: METADATA: 144 uygun eser bulundu. Ba+ƒar-¦s-¦z kaynaklar: met (kullan-¦labilir eser yok)
+11-25 13:27:02.135 20878 20982 I RotationPipeline: URL: G+¦rsel adresi +º+¦z++mlendi: NGA.
+11-25 13:27:02.136 20878 20982 I RotationPipeline: DOWNLOAD: G+¦rsel indiriliyor: NGA.
+11-25 13:27:07.512 20878 20982 I RotationPipeline: VALIDATE: G+¦rsel do-ƒruland-¦: 4096x3131, 3849 KB.
+11-25 13:27:07.512 20878 20982 I RotationPipeline: APPLY: Duvar k+ó-ƒ-¦d-¦ uygulan-¦yor (HOME).
+11-25 13:27:08.195 20878 20982 I RotationPipeline: SUCCESS: Otomatik de-ƒi+ƒim ba+ƒar-¦l-¦: Argenteuil -+ NGA.
+11-25 13:27:08.195 20878 20982 I WallpaperStudioQA: rotation_run ok=true stage=SUCCESS provider=nga item=52186 target=HOME msg=Otomatik de-ƒi+ƒim ba+ƒar-¦l-¦: Argenteuil -+ NGA.
+11-25 13:27:48.318 20878 20992 I RotationPipeline: CONFIG: Ayarlar okundu: 6 saatte bir, Rastgele.
+11-25 13:27:48.320 20878 20992 I RotationPipeline: CONSTRAINTS: A-ƒ kullan-¦labilir.
+11-25 13:27:48.320 20878 20992 I RotationPipeline: SOURCES: Se+ºili kaynaklar: met, cleveland, nga, artic, vam, rijks, nasa
+11-25 13:27:48.976 20878 20983 I RotationPipeline: METADATA: 144 uygun eser bulundu. Ba+ƒar-¦s-¦z kaynaklar: met (kullan-¦labilir eser yok)
+11-25 13:27:48.978 20878 20983 I RotationPipeline: URL: G+¦rsel adresi +º+¦z++mlendi: NASA.
+11-25 13:27:48.978 20878 20983 I RotationPipeline: DOWNLOAD: G+¦rsel indiriliyor: NASA.
+11-25 13:27:50.126 20878 20983 I RotationPipeline: VALIDATE: G+¦rsel do-ƒruland-¦: 846x916, 147 KB.
+11-25 13:27:50.127 20878 20983 I RotationPipeline: APPLY: Duvar k+ó-ƒ-¦d-¦ uygulan-¦yor (HOME).
+11-25 13:27:50.516 20878 20983 I RotationPipeline: SUCCESS: Otomatik de-ƒi+ƒim ba+ƒar-¦l-¦: Stellar Interlopers Caught Speeding Through Space -+ NASA.
+11-25 13:27:50.516 20878 20983 I WallpaperStudioQA: rotation_run ok=true stage=SUCCESS provider=nasa item=PIA11749 target=HOME msg=Otomatik de-ƒi+ƒim ba+ƒar-¦l-¦: Stellar Interlopers Caught Speeding Through Space -+ NASA.
+11-25 13:28:30.631 20878 21094 I RotationPipeline: CONFIG: Ayarlar okundu: 6 saatte bir, Rastgele.
+11-25 13:28:30.634 20878 21094 I RotationPipeline: CONSTRAINTS: A-ƒ kullan-¦labilir.
+11-25 13:28:30.635 20878 21094 I RotationPipeline: SOURCES: Se+ºili kaynaklar: met, cleveland, nga, artic, vam, rijks, nasa
+11-25 13:28:31.148 20878 20980 I RotationPipeline: METADATA: 144 uygun eser bulundu. Ba+ƒar-¦s-¦z kaynaklar: met (kullan-¦labilir eser yok)
+11-25 13:28:31.150 20878 20980 I RotationPipeline: URL: G+¦rsel adresi +º+¦z++mlendi: Cleveland.
+11-25 13:28:31.150 20878 20980 I RotationPipeline: DOWNLOAD: G+¦rsel indiriliyor: Cleveland.
+11-25 13:28:36.262 20878 20980 I RotationPipeline: VALIDATE: G+¦rsel do-ƒruland-¦: 3400x2841, 5263 KB.
+11-25 13:28:36.262 20878 20980 I RotationPipeline: APPLY: Duvar k+ó-ƒ-¦d-¦ uygulan-¦yor (HOME).
+11-25 13:28:37.093 20878 20980 I RotationPipeline: SUCCESS: Otomatik de-ƒi+ƒim ba+ƒar-¦l-¦: Church Street El -+ Cleveland.
+11-25 13:28:37.094 20878 20980 I WallpaperStudioQA: rotation_run ok=true stage=SUCCESS provider=cleveland item=149112 target=HOME msg=Otomatik de-ƒi+ƒim ba+ƒar-¦l-¦: Church Street El -+ Cleveland.
+11-25 13:29:17.189 20878 20995 I RotationPipeline: CONFIG: Ayarlar okundu: 6 saatte bir, Rastgele.
+11-25 13:29:17.191 20878 20995 I RotationPipeline: CONSTRAINTS: A-ƒ kullan-¦labilir.
+11-25 13:29:17.191 20878 20995 I RotationPipeline: SOURCES: Se+ºili kaynaklar: met, cleveland, nga, artic, vam, rijks, nasa
+11-25 13:29:17.698 20878 20993 I RotationPipeline: METADATA: 144 uygun eser bulundu. Ba+ƒar-¦s-¦z kaynaklar: met (kullan-¦labilir eser yok)
+11-25 13:29:17.700 20878 20993 I RotationPipeline: URL: G+¦rsel adresi +º+¦z++mlendi: Rijksmuseum.
+11-25 13:29:17.700 20878 20993 I RotationPipeline: DOWNLOAD: G+¦rsel indiriliyor: Rijksmuseum.
+11-25 13:29:19.392 20878 20993 I RotationPipeline: VALIDATE: G+¦rsel do-ƒruland-¦: 5048x6397, 4663 KB.
+11-25 13:29:19.392 20878 20993 I RotationPipeline: APPLY: Duvar k+ó-ƒ-¦d-¦ uygulan-¦yor (HOME).
+11-25 13:29:20.292 20878 20993 I RotationPipeline: SUCCESS: Otomatik de-ƒi+ƒim ba+ƒar-¦l-¦: Portrait of Willem Bilderdijk -+ Rijksmuseum.
+11-25 13:29:20.292 20878 20993 I WallpaperStudioQA: rotation_run ok=true stage=SUCCESS provider=rijks item=200106079 target=HOME msg=Otomatik de-ƒi+ƒim ba+ƒar-¦l-¦: Portrait of Willem Bilderdijk -+ Rijksmuseum.

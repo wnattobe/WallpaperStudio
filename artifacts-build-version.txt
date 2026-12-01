@@ -1,0 +1,16 @@
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+
+------------------------------------------------------------
+Gradle 8.9
+------------------------------------------------------------
+
+Build time:    2024-07-11 14:37:41 UTC
+Revision:      d536ef36a19186ccc596d8817123e5445f30fef8
+
+Kotlin:        1.9.23
+Groovy:        3.0.21
+Ant:           Apache Ant(TM) version 1.10.13 compiled on January 4 2023
+Launcher JVM:  17.0.20 (Eclipse Adoptium 17.0.20+8)
+Daemon JVM:    C:\Program Files\Eclipse Adoptium\jdk-17.0.20.8-hotspot (no JDK specified, using current Java home)
+OS:            Windows 10 10.0 amd64
+

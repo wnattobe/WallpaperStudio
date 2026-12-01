@@ -1,0 +1,30 @@
+--------- beginning of main
+11-25 13:39:33.951 26945 27070 I WallpaperStudioQA: rotation_setup enabled=true sources=[met, cleveland, nga, artic, vam, rijks] categories=[] freq=6 strategy=BALANCED wifi=false
+11-25 13:39:36.092 26945 28324 I RotationPipeline: CONFIG: Ayarlar okundu: 6 saatte bir, Dengeli sa-ƒlay-¦c-¦ da-ƒ-¦l-¦m-¦.
+11-25 13:39:36.094 26945 28324 I RotationPipeline: CONSTRAINTS: A-ƒ kullan-¦labilir.
+11-25 13:39:36.094 26945 28324 I RotationPipeline: SOURCES: Se+ºili kaynaklar: met, cleveland, nga, artic, vam, rijks (yaln-¦zca m++zeler)
+11-25 13:39:39.482 26945 28324 I RotationPipeline: source met: search empty, using verified featured set
+11-25 13:39:40.945 26945 27072 I RotationPipeline: METADATA: 128 uygun eser bulundu.
+11-25 13:39:40.954 26945 27072 I RotationPipeline: URL: G+¦rsel adresi +º+¦z++mlendi: Cleveland.
+11-25 13:39:40.955 26945 27072 I RotationPipeline: DOWNLOAD: G+¦rsel indiriliyor: Cleveland.
+11-25 13:39:42.535 26945 27072 I RotationPipeline: VALIDATE: G+¦rsel do-ƒruland-¦: 2529x3400, 841 KB.
+11-25 13:39:42.535 26945 27072 I RotationPipeline: APPLY: Duvar k+ó-ƒ-¦d-¦ uygulan-¦yor (HOME).
+11-25 13:39:44.389 26945 27072 I RotationPipeline: SUCCESS: Otomatik de-ƒi+ƒim ba+ƒar-¦l-¦: Portrait of Tieleman Roosterman -+ Cleveland.
+11-25 13:39:44.390 26945 27072 I WallpaperStudioQA: rotation_run ok=true stage=SUCCESS provider=cleveland item=160885 target=HOME msg=Otomatik de-ƒi+ƒim ba+ƒar-¦l-¦: Portrait of Tieleman Roosterman -+ Cleveland.
+11-25 13:40:19.483 26945 28326 I RotationPipeline: CONFIG: Ayarlar okundu: 6 saatte bir, Dengeli sa-ƒlay-¦c-¦ da-ƒ-¦l-¦m-¦.
+11-25 13:40:19.486 26945 28326 I RotationPipeline: CONSTRAINTS: A-ƒ kullan-¦labilir.
+11-25 13:40:19.486 26945 28326 I RotationPipeline: SOURCES: Se+ºili kaynaklar: met, cleveland, nga, artic, vam, rijks (yaln-¦zca m++zeler)
+11-25 13:40:19.868 26945 28322 I RotationPipeline: source met: search empty, using verified featured set
+11-25 13:40:21.242 26945 28319 I RotationPipeline: METADATA: 128 uygun eser bulundu.
+11-25 13:40:21.250 26945 28319 I RotationPipeline: URL: G+¦rsel adresi +º+¦z++mlendi: V&A.
+11-25 13:40:21.251 26945 28319 I RotationPipeline: DOWNLOAD: G+¦rsel indiriliyor: V&A.
+11-25 13:40:23.364 26945 28319 I RotationPipeline: VALIDATE: G+¦rsel do-ƒruland-¦: 1760x2500, 1126 KB.
+11-25 13:40:23.365 26945 28319 I RotationPipeline: APPLY: Duvar k+ó-ƒ-¦d-¦ uygulan-¦yor (HOME).
+11-25 13:40:25.913 26945 28319 I RotationPipeline: SUCCESS: Otomatik de-ƒi+ƒim ba+ƒar-¦l-¦: Indian -+ V&A.
+11-25 13:40:25.914 26945 28319 I WallpaperStudioQA: rotation_run ok=true stage=SUCCESS provider=vam item=O78207 target=HOME msg=Otomatik de-ƒi+ƒim ba+ƒar-¦l-¦: Indian -+ V&A.
+11-25 13:41:01.169 26945 27072 I WallpaperStudioQA: diag_legacy enabled=true source=MUSEUM interval=12 home=true lock=true wifi=false pauseBattery=true
+11-25 13:41:01.176 26945 27072 I WallpaperStudioQA: diag_daily enabled=true sources=[met, cleveland, nga, artic, vam, rijks] categories=[] freq=6 strategy=BALANCED wifi=false mobile=true maxBytes=26214400 targetHome=true targetLock=false
+11-25 13:41:01.176 26945 27072 I WallpaperStudioQA: diag_device powerSave=false online=true wifi=true cellular=false
+11-25 13:41:01.209 26945 27072 I WallpaperStudioQA: diag_work id=b241f389-c9a8-4e9f-9c73-c91f0579dd5b state=ENQUEUED attempt=0 tags=[config_v2:h=6:w=false:p=artic+cleveland+met+nga+rijks+vam, com.wallpaperstudio.app.worker.AutoChangeWorker, pool=artic+cleveland+met+nga+rijks+vam] output={}
+11-25 13:41:01.229 26945 27072 I WallpaperStudioQA: diag_history count=15 recent=[vam/O78207@1795603225909, cleveland/160885@1795603184386, nga/52186@1795603132286, nga/1201@1795603056573, met/436535@1795602915587, met/436535@1795602832262, met/436155@1795602789181, rijks/200106079@1795602560290]
+11-25 13:41:01.232 26945 27072 I WallpaperStudioQA: diag_status stage=SUCCESS ok=true at=1795603225914 provider=vam item=O78207 target=HOME msg=Otomatik de-ƒi+ƒim ba+ƒar-¦l-¦: Indian -+ V&A.

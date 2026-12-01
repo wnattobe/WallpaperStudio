@@ -1,0 +1,2 @@
+21947 u0_a512      20   0 6.7G 254M 116M R 32.1   3.3   0:19.90 com.wallpaperstudio.app
+21947 u0_a512      20   0 6.7G 254M 116M S 29.6   3.3   0:19.99 com.wallpaperstudio.app

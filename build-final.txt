@@ -1,0 +1,99 @@
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+> Task :app:clean
+> Task :app:checkKotlinGradlePluginConfigurationErrors
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:generateDebugBuildConfig FROM-CACHE
+> Task :app:generateDebugResValues FROM-CACHE
+> Task :app:mapDebugSourceSetPaths
+> Task :app:generateDebugResources FROM-CACHE
+> Task :app:checkDebugAarMetadata
+> Task :app:mergeDebugResources FROM-CACHE
+> Task :app:packageDebugResources FROM-CACHE
+> Task :app:parseDebugLocalResources FROM-CACHE
+> Task :app:createDebugCompatibleScreenManifests
+> Task :app:extractDeepLinksDebug FROM-CACHE
+> Task :app:processDebugMainManifest FROM-CACHE
+> Task :app:processDebugManifest FROM-CACHE
+> Task :app:processDebugManifestForPackage FROM-CACHE
+> Task :app:processDebugResources FROM-CACHE
+> Task :app:javaPreCompileDebug FROM-CACHE
+> Task :app:preDebugUnitTestBuild UP-TO-DATE
+> Task :app:javaPreCompileDebugUnitTest FROM-CACHE
+> Task :app:preDebugAndroidTestBuild SKIPPED
+> Task :app:generateDebugAndroidTestResValues FROM-CACHE
+> Task :app:extractProguardFiles
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :app:mergeDebugShaders
+> Task :app:compileDebugShaders NO-SOURCE
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :app:mergeDebugAssets
+> Task :app:compressDebugAssets FROM-CACHE
+> Task :app:desugarDebugFileDependencies FROM-CACHE
+> Task :app:mergeDebugJniLibFolders
+> Task :app:mergeDebugNativeLibs
+> Task :app:validateSigningDebug
+> Task :app:checkDebugDuplicateClasses
+> Task :app:writeDebugAppMetadata
+> Task :app:stripDebugDebugSymbols
+> Task :app:mergeExtDexDebug FROM-CACHE
+> Task :app:mergeLibDexDebug FROM-CACHE
+> Task :app:writeDebugSigningConfigVersions
+> Task :app:kaptGenerateStubsDebugKotlin
+> Task :app:kaptDebugKotlin FROM-CACHE
+
+> Task :app:compileDebugKotlin
+w: file:///C:/Users/Administrator/Documents/Projeler/WallpaperStudio/app/src/main/java/com/wallpaperstudio/app/ui/screens/CollectionDetailScreen.kt:45:5 Parameter 'onAddWallpaper' is never used
+w: file:///C:/Users/Administrator/Documents/Projeler/WallpaperStudio/app/src/main/java/com/wallpaperstudio/app/ui/screens/CollectionsScreen.kt:59:9 Variable 'context' is never used
+w: file:///C:/Users/Administrator/Documents/Projeler/WallpaperStudio/app/src/main/java/com/wallpaperstudio/app/ui/screens/DailyArtGalleryScreen.kt:51:5 Parameter 'onOpenWallpaper' is never used
+w: file:///C:/Users/Administrator/Documents/Projeler/WallpaperStudio/app/src/main/java/com/wallpaperstudio/app/ui/screens/DepthPreviewScreen.kt:74:9 Variable 'previewX' is never used
+w: file:///C:/Users/Administrator/Documents/Projeler/WallpaperStudio/app/src/main/java/com/wallpaperstudio/app/ui/screens/DepthPreviewScreen.kt:75:9 Variable 'previewY' is never used
+w: file:///C:/Users/Administrator/Documents/Projeler/WallpaperStudio/app/src/main/java/com/wallpaperstudio/app/ui/screens/ProfileScreen.kt:67:9 Variable 'scope' is never used
+w: file:///C:/Users/Administrator/Documents/Projeler/WallpaperStudio/app/src/main/java/com/wallpaperstudio/app/ui/screens/WallpaperDetailScreen.kt:82:5 Parameter 'onOpenCollections' is never used
+w: file:///C:/Users/Administrator/Documents/Projeler/WallpaperStudio/app/src/main/java/com/wallpaperstudio/app/ui/screens/WallpaperDetailScreen.kt:108:44 'ArrowBack: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Rounded.ArrowBack
+w: file:///C:/Users/Administrator/Documents/Projeler/WallpaperStudio/app/src/main/java/com/wallpaperstudio/app/ui/screens/WallpaperDetailScreen.kt:244:32 'ArrowBack: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Rounded.ArrowBack
+w: file:///C:/Users/Administrator/Documents/Projeler/WallpaperStudio/app/src/main/java/com/wallpaperstudio/app/ui/screens/WallpaperDetailScreen.kt:285:9 Variable 'context' is never used
+w: file:///C:/Users/Administrator/Documents/Projeler/WallpaperStudio/app/src/main/java/com/wallpaperstudio/app/ui/theme/Theme.kt:70:20 'setter for statusBarColor: Int' is deprecated. Deprecated in Java
+w: file:///C:/Users/Administrator/Documents/Projeler/WallpaperStudio/app/src/main/java/com/wallpaperstudio/app/ui/theme/Theme.kt:71:20 'setter for navigationBarColor: Int' is deprecated. Deprecated in Java
+w: file:///C:/Users/Administrator/Documents/Projeler/WallpaperStudio/app/src/main/java/com/wallpaperstudio/app/ui/viewmodel/HomeViewModel.kt:18:5 Parameter 'favRepo' is never used
+
+> Task :app:compileDebugJavaWithJavac
+> Task :app:processDebugJavaRes
+> Task :app:bundleDebugClassesToCompileJar
+> Task :app:bundleDebugClassesToRuntimeJar
+> Task :app:generateDebugLintReportModel
+> Task :app:generateDebugAndroidTestLintModel
+> Task :app:generateDebugUnitTestLintModel
+> Task :app:kaptGenerateStubsDebugUnitTestKotlin
+> Task :app:dexBuilderDebug
+> Task :app:mergeDebugGlobalSynthetics FROM-CACHE
+> Task :app:mergeProjectDexDebug
+> Task :app:kaptDebugUnitTestKotlin
+> Task :app:compileDebugUnitTestKotlin
+> Task :app:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :app:processDebugUnitTestJavaRes
+
+> Task :app:testDebugUnitTest
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+
+> Task :app:mergeDebugJavaResource
+> Task :app:packageDebug
+> Task :app:createDebugApkListingFileRedirect
+> Task :app:assembleDebug
+> Task :app:lintAnalyzeDebug
+> Task :app:lintAnalyzeDebugAndroidTest
+> Task :app:lintAnalyzeDebugUnitTest
+
+> Task :app:lintReportDebug
+Wrote HTML report to file:///C:/Users/Administrator/Documents/Projeler/WallpaperStudio/app/build/reports/lint-results-debug.html
+
+> Task :app:lintDebug
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.9/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 1m 46s
+59 actionable tasks: 39 executed, 20 from cache

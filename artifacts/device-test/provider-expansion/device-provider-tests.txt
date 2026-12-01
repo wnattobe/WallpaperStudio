@@ -1,0 +1,49 @@
+--------- beginning of main
+11-25 07:12:10.698 28124 28163 I WallpaperStudioQA: provider_fetch inaturalist records=20 ms=122 sample=Rough Gecko #416249718
+11-25 07:12:15.841 28124 28163 I WallpaperStudioQA: provider_fetch wallhaven records=24 ms=36 sample=Wallhaven 9oe8yd -+ 3840x1634
+11-25 07:12:21.626 28124 28877 I WallpaperStudioQA: provider_fetch polyhaven records=20 ms=694 sample=Aarfontein Dawn
+11-25 07:12:27.720 28124 28877 I WallpaperStudioQA: provider_fetch nasa records=20 ms=1003 sample=Nature Canvas
+11-25 07:12:34.667 28124 28877 I WallpaperStudioQA: provider_fetch wikimedia records=20 ms=1858 sample=Alfombra de algas amarillas, parque nacional Ras Muhammad, Egipto, 2022-03-27, DD 42
+11-25 07:13:04.051 28124 28877 I WallpaperStudioQA: provider_fetch openverse records=20 ms=24297 sample=nature
+11-25 07:13:09.132 28124 28877 W WallpaperStudioQA: provider_fetch unavailable nps
+11-25 07:13:14.227 28124 28877 W WallpaperStudioQA: provider_fetch unavailable flickr
+11-25 07:13:19.325 28124 28886 W WallpaperStudioQA: provider_fetch unavailable usgs
+11-25 07:13:24.417 28124 28886 W WallpaperStudioQA: provider_fetch unavailable noaa
+11-25 07:13:32.260 28124 28160 I WallpaperStudioQA: motion_fetch nasa records=12 ms=2727 sample=https://images-assets.nasa.gov/video/Earth Views from the International Space Station/Earth Views from the International Space Station~large.mp4
+11-25 07:13:41.184 28124 28160 I WallpaperStudioQA: motion_fetch wikimedia records=12 ms=834 sample=https://upload.wikimedia.org/wikipedia/commons/e/e0/20%2C000_Leagues_Under_the_Sea_%281916%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+11-25 07:13:49.268 28124 28160 I WallpaperStudioQA: provider_state smithsonian status=KEY_REQUIRED hasKey=false masked=null lastSuccess=null error=null
+11-25 07:13:49.268 28124 28160 I WallpaperStudioQA: provider_state europeana status=KEY_REQUIRED hasKey=false masked=null lastSuccess=null error=null
+11-25 07:13:49.268 28124 28160 I WallpaperStudioQA: provider_state harvard status=KEY_REQUIRED hasKey=false masked=null lastSuccess=null error=null
+11-25 07:13:49.268 28124 28160 I WallpaperStudioQA: provider_state rijks status=READY hasKey=false masked=null lastSuccess=null error=null
+11-25 07:13:49.268 28124 28160 I WallpaperStudioQA: provider_state nasa status=READY hasKey=false masked=null lastSuccess=null error=null
+11-25 07:13:49.268 28124 28160 I WallpaperStudioQA: provider_state nga status=READY hasKey=false masked=null lastSuccess=null error=null
+11-25 07:13:49.269 28124 28160 I WallpaperStudioQA: provider_state cleveland status=READY hasKey=false masked=null lastSuccess=null error=null
+11-25 07:13:49.269 28124 28160 I WallpaperStudioQA: provider_state loc status=READY hasKey=false masked=null lastSuccess=null error=null
+11-25 07:13:49.269 28124 28160 I WallpaperStudioQA: provider_state artic status=READY hasKey=false masked=null lastSuccess=null error=null
+11-25 07:13:49.269 28124 28160 I WallpaperStudioQA: provider_state wikimedia status=READY hasKey=false masked=null lastSuccess=null error=null
+11-25 07:13:49.269 28124 28160 I WallpaperStudioQA: provider_state openverse status=READY hasKey=false masked=null lastSuccess=null error=null
+11-25 07:13:49.269 28124 28160 I WallpaperStudioQA: provider_state nps status=KEY_REQUIRED hasKey=false masked=null lastSuccess=null error=null
+11-25 07:13:49.269 28124 28160 I WallpaperStudioQA: provider_state usgs status=READY hasKey=false masked=null lastSuccess=null error=null
+11-25 07:13:49.269 28124 28160 I WallpaperStudioQA: provider_state noaa status=READY hasKey=false masked=null lastSuccess=null error=null
+11-25 07:13:49.269 28124 28160 I WallpaperStudioQA: provider_state inaturalist status=READY hasKey=false masked=null lastSuccess=null error=null
+11-25 07:13:49.269 28124 28160 I WallpaperStudioQA: provider_state flickr status=KEY_REQUIRED hasKey=false masked=null lastSuccess=null error=null
+11-25 07:13:49.269 28124 28160 I WallpaperStudioQA: provider_state wallhaven status=READY hasKey=false masked=null lastSuccess=null error=null
+11-25 07:13:49.269 28124 28160 I WallpaperStudioQA: provider_state polyhaven status=READY hasKey=false masked=null lastSuccess=null error=null
+11-25 07:13:49.269 28124 28160 I WallpaperStudioQA: provider_sources [met, nga, cleveland, artic, vam, rijks, nasa, loc, wikimedia, openverse, inaturalist, wallhaven, polyhaven]
+--------- beginning of main
+11-25 07:15:50.702 30285 30344 I WallpaperStudioQA: decode_summary inaturalist decoded=0
+11-25 07:16:03.711 30285 30344 I WallpaperStudioQA: decode_ok wallhaven bytes=2814332 dims=3840x1634
+11-25 07:16:04.487 30285 30344 I WallpaperStudioQA: decode_ok wallhaven bytes=7983863 dims=3840x2160
+11-25 07:16:04.921 30285 30344 I WallpaperStudioQA: decode_ok wallhaven bytes=1420562 dims=4378x2919
+11-25 07:16:04.927 30285 30344 I WallpaperStudioQA: decode_summary wallhaven decoded=3
+11-25 07:16:21.796 30285 30349 I WallpaperStudioQA: decode_ok polyhaven bytes=21171164 dims=8192x4096
+11-25 07:16:25.821 30285 30349 I WallpaperStudioQA: decode_ok polyhaven bytes=23626563 dims=8192x4096
+11-25 07:16:29.934 30285 30349 I WallpaperStudioQA: decode_ok polyhaven bytes=24690218 dims=8192x4096
+11-25 07:16:29.943 30285 30349 I WallpaperStudioQA: decode_summary polyhaven decoded=3
+11-25 07:16:43.392 30285 30349 I WallpaperStudioQA: decode_ok nasa bytes=49018 dims=1010x899
+11-25 07:16:44.598 30285 30349 I WallpaperStudioQA: decode_ok nasa bytes=52631 dims=590x590
+11-25 07:16:44.598 30285 30349 I WallpaperStudioQA: decode_summary nasa decoded=2
+11-25 07:17:00.670 30285 30349 I WallpaperStudioQA: decode_ok wikimedia bytes=9515851 dims=7812x5208
+11-25 07:17:02.271 30285 30349 I WallpaperStudioQA: decode_ok wikimedia bytes=12029583 dims=4568x2886
+11-25 07:17:04.118 30285 30349 I WallpaperStudioQA: decode_ok wikimedia bytes=16068032 dims=7295x3068
+11-25 07:17:04.124 30285 30349 I WallpaperStudioQA: decode_summary wikimedia decoded=3

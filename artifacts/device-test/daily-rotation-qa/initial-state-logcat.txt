@@ -1,0 +1,21 @@
+--------- beginning of main
+11-25 12:57:09.741 31960 32005 I WallpaperStudioQA: history_dump static=1 live=0 enabled=true freq=6 pool=[nasa, wallhaven, inaturalist, polyhaven] last=wallhaven
+11-25 12:57:09.799 31960 32005 I WallpaperStudioQA: provider_state smithsonian status=KEY_REQUIRED hasKey=false masked=null lastSuccess=null error=null
+11-25 12:57:09.799 31960 32005 I WallpaperStudioQA: provider_state europeana status=KEY_REQUIRED hasKey=false masked=null lastSuccess=null error=null
+11-25 12:57:09.799 31960 32005 I WallpaperStudioQA: provider_state harvard status=KEY_REQUIRED hasKey=false masked=null lastSuccess=null error=null
+11-25 12:57:09.799 31960 32005 I WallpaperStudioQA: provider_state rijks status=READY hasKey=false masked=null lastSuccess=null error=null
+11-25 12:57:09.799 31960 32005 I WallpaperStudioQA: provider_state nasa status=READY hasKey=false masked=null lastSuccess=null error=null
+11-25 12:57:09.799 31960 32005 I WallpaperStudioQA: provider_state nga status=READY hasKey=false masked=null lastSuccess=null error=null
+11-25 12:57:09.799 31960 32005 I WallpaperStudioQA: provider_state cleveland status=READY hasKey=false masked=null lastSuccess=null error=null
+11-25 12:57:09.799 31960 32005 I WallpaperStudioQA: provider_state loc status=READY hasKey=false masked=null lastSuccess=null error=null
+11-25 12:57:09.799 31960 32005 I WallpaperStudioQA: provider_state artic status=READY hasKey=false masked=null lastSuccess=null error=null
+11-25 12:57:09.799 31960 32005 I WallpaperStudioQA: provider_state wikimedia status=READY hasKey=false masked=null lastSuccess=null error=null
+11-25 12:57:09.799 31960 32005 I WallpaperStudioQA: provider_state openverse status=READY hasKey=false masked=null lastSuccess=null error=null
+11-25 12:57:09.799 31960 32005 I WallpaperStudioQA: provider_state nps status=KEY_REQUIRED hasKey=false masked=null lastSuccess=null error=null
+11-25 12:57:09.799 31960 32005 I WallpaperStudioQA: provider_state usgs status=READY hasKey=false masked=null lastSuccess=null error=null
+11-25 12:57:09.799 31960 32005 I WallpaperStudioQA: provider_state noaa status=READY hasKey=false masked=null lastSuccess=null error=null
+11-25 12:57:09.799 31960 32005 I WallpaperStudioQA: provider_state inaturalist status=READY hasKey=false masked=null lastSuccess=null error=null
+11-25 12:57:09.799 31960 32005 I WallpaperStudioQA: provider_state flickr status=KEY_REQUIRED hasKey=false masked=null lastSuccess=null error=null
+11-25 12:57:09.799 31960 32005 I WallpaperStudioQA: provider_state wallhaven status=READY hasKey=false masked=null lastSuccess=null error=null
+11-25 12:57:09.799 31960 32005 I WallpaperStudioQA: provider_state polyhaven status=READY hasKey=false masked=null lastSuccess=null error=null
+11-25 12:57:09.800 31960 32005 I WallpaperStudioQA: provider_sources [met, nga, cleveland, artic, vam, rijks, nasa, loc, wikimedia, openverse, inaturalist, wallhaven, polyhaven]

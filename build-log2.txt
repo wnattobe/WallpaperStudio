@@ -1,0 +1,32 @@
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+> Task :app:clean FAILED
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:clean'.
+> java.io.IOException: Unable to delete directory 'C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build'
+    Failed to delete some children. This might happen because a process has files open or has its working directory set in the target directory.
+    - C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\intermediates\lint-cache\lintAnalyzeDebug\migrated-jars\androidx.compose.runtime.lint.RuntimeIssueRegistry-4d851bea0bfaac9d..jar
+    - C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\intermediates\lint-cache\lintAnalyzeDebug\migrated-jars
+    - C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\intermediates\lint-cache\lintAnalyzeDebug
+    - C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\intermediates\lint-cache\lintAnalyzeDebugUnitTest\migrated-jars\androidx.lifecycle.lint.LiveDataCoreIssueRegistry-40d4908416c7a8aa..jar
+    - C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\intermediates\lint-cache\lintAnalyzeDebugUnitTest\migrated-jars
+    - C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\intermediates\lint-cache\lintAnalyzeDebugUnitTest
+    - C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\intermediates\lint-cache
+    - C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\intermediates
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.9/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 3s
+1 actionable task: 1 executed

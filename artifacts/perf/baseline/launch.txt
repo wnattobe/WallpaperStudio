@@ -1,0 +1,17 @@
+=== COLD (force-stop before each) ===
+LaunchState: COLD
+TotalTime: 1173
+WaitTime: 1178
+LaunchState: COLD
+TotalTime: 1082
+WaitTime: 1086
+LaunchState: COLD
+TotalTime: 1080
+WaitTime: 1086
+=== WARM (home, then start) ===
+TotalTime: 62
+WaitTime: 65
+TotalTime: 58
+WaitTime: 61
+TotalTime: 84
+WaitTime: 89

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Pre-Android 12 Auto Backup rules.
+
+    The API credential file is ciphertext sealed with a key that lives in the
+    Android Keystore. Keystore material is never backed up, so a restored copy
+    could never be decrypted: backing it up would only create dead entries.
+    Excluding it keeps keys off cloud backups and leaves a restore in a clean
+    "re-enter your key" state (the app also self-heals undecryptable entries).
+-->
+<full-backup-content>
+    <exclude domain="file" path="secure_credentials/" />
+</full-backup-content>

@@ -1,0 +1,2 @@
+            Graphics:    80984                          80984
+           TOTAL PSS:   227610            TOTAL RSS:   334092       TOTAL SWAP PSS:       68

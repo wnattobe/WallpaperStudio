@@ -1,0 +1,6 @@
+--------- beginning of main
+11-25 12:59:35.026 11192 11270 I WallpaperStudioQA: diag_legacy enabled=true source=MUSEUM interval=12 home=true lock=true wifi=false pauseBattery=true
+11-25 12:59:35.026 11192 11270 I WallpaperStudioQA: diag_daily enabled=true sources=[nasa, wallhaven, inaturalist, polyhaven] categories=[] freq=6 strategy=BALANCED wifi=false mobile=true maxBytes=26214400 targetHome=true targetLock=false
+11-25 12:59:35.028 11192 11270 I WallpaperStudioQA: diag_device powerSave=false online=true wifi=true cellular=false
+11-25 12:59:35.177 11192 11270 I WallpaperStudioQA: diag_work id=b241f389-c9a8-4e9f-9c73-c91f0579dd5b state=ENQUEUED attempt=0 tags=[com.wallpaperstudio.app.worker.AutoChangeWorker] output={}
+11-25 12:59:35.240 11192 11270 I WallpaperStudioQA: diag_history count=1 recent=[wallhaven/21jkkg@1795580927664]

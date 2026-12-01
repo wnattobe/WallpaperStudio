@@ -1,0 +1,51 @@
+--------- beginning of main
+11-25 13:33:49.589 23979 24080 I RotationPipeline: CONFIG: Ayarlar okundu: 6 saatte bir, Dengeli sa-ƒlay-¦c-¦ da-ƒ-¦l-¦m-¦.
+11-25 13:33:49.590 23979 24080 I RotationPipeline: CONSTRAINTS: A-ƒ kullan-¦labilir.
+11-25 13:33:49.591 23979 24080 I RotationPipeline: SOURCES: Se+ºili kaynaklar: met, cleveland, nga, artic, vam, rijks, nasa
+11-25 13:33:50.576 23979 24077 I RotationPipeline: source met: search empty, using verified featured set
+11-25 13:33:50.876 23979 24088 I RotationPipeline: METADATA: 152 uygun eser bulundu.
+11-25 13:33:50.879 23979 24088 I RotationPipeline: URL: G+¦rsel adresi +º+¦z++mlendi: NASA.
+11-25 13:33:50.879 23979 24088 I RotationPipeline: DOWNLOAD: G+¦rsel indiriliyor: NASA.
+11-25 13:33:51.714 23979 24088 I RotationPipeline: DOWNLOAD: G+¦rsel indiriliyor: The Met.
+11-25 13:33:51.719 23979 24088 I RotationPipeline: VALIDATE: G+¦rsel do-ƒruland-¦: 4000x3184, 8096 KB.
+11-25 13:33:51.719 23979 24088 I RotationPipeline: APPLY: Duvar k+ó-ƒ-¦d-¦ uygulan-¦yor (HOME).
+11-25 13:33:52.263 23979 24088 I RotationPipeline: SUCCESS: Otomatik de-ƒi+ƒim ba+ƒar-¦l-¦: Wheat Field with Cypresses -+ The Met.
+11-25 13:33:52.263 23979 24088 I WallpaperStudioQA: rotation_run ok=true stage=SUCCESS provider=met item=436535 target=HOME msg=Otomatik de-ƒi+ƒim ba+ƒar-¦l-¦: Wheat Field with Cypresses -+ The Met.
+--------- beginning of main
+11-25 13:34:55.099 23979 25705 I RotationPipeline: CONFIG: Ayarlar okundu: 6 saatte bir, Dengeli sa-ƒlay-¦c-¦ da-ƒ-¦l-¦m-¦.
+11-25 13:34:55.101 23979 25705 I RotationPipeline: CONSTRAINTS: A-ƒ kullan-¦labilir.
+11-25 13:34:55.101 23979 25705 I RotationPipeline: SOURCES: Se+ºili kaynaklar: met, cleveland, nga, artic, vam, rijks, nasa
+11-25 13:34:55.810 23979 25706 I RotationPipeline: source met: search empty, using verified featured set
+11-25 13:34:56.117 23979 25717 I RotationPipeline: METADATA: 152 uygun eser bulundu.
+11-25 13:34:56.119 23979 25717 I RotationPipeline: URL: G+¦rsel adresi +º+¦z++mlendi: Art Institute.
+11-25 13:34:56.119 23979 25717 I RotationPipeline: DOWNLOAD: G+¦rsel indiriliyor: Art Institute.
+11-25 13:35:15.068 23979 25717 I RotationPipeline: DOWNLOAD: G+¦rsel indiriliyor: The Met.
+11-25 13:35:15.072 23979 25717 I RotationPipeline: VALIDATE: G+¦rsel do-ƒruland-¦: 4000x3184, 8096 KB.
+11-25 13:35:15.072 23979 25717 I RotationPipeline: APPLY: Duvar k+ó-ƒ-¦d-¦ uygulan-¦yor (HOME).
+11-25 13:35:15.589 23979 25717 I RotationPipeline: SUCCESS: Otomatik de-ƒi+ƒim ba+ƒar-¦l-¦: Wheat Field with Cypresses -+ The Met.
+11-25 13:35:15.589 23979 25717 I WallpaperStudioQA: rotation_run ok=true stage=SUCCESS provider=met item=436535 target=HOME msg=Otomatik de-ƒi+ƒim ba+ƒar-¦l-¦: Wheat Field with Cypresses -+ The Met.
+--------- beginning of main
+11-25 13:37:25.604 26945 27066 I RotationPipeline: CONFIG: Ayarlar okundu: 6 saatte bir, Dengeli sa-ƒlay-¦c-¦ da-ƒ-¦l-¦m-¦.
+11-25 13:37:25.607 26945 27066 I RotationPipeline: CONSTRAINTS: A-ƒ kullan-¦labilir.
+11-25 13:37:25.607 26945 27066 I RotationPipeline: SOURCES: Se+ºili kaynaklar: met, cleveland, nga, artic, vam, rijks, nasa
+11-25 13:37:27.242 26945 27179 I RotationPipeline: source met: search empty, using verified featured set
+11-25 13:37:34.339 26945 27184 I RotationPipeline: METADATA: 152 uygun eser bulundu.
+11-25 13:37:34.351 26945 27184 I RotationPipeline: URL: G+¦rsel adresi +º+¦z++mlendi: NGA.
+11-25 13:37:34.352 26945 27184 I RotationPipeline: DOWNLOAD: G+¦rsel indiriliyor: NGA.
+11-25 13:37:35.802 26945 27184 I RotationPipeline: VALIDATE: G+¦rsel do-ƒruland-¦: 4096x3421, 3261 KB.
+11-25 13:37:35.802 26945 27184 I RotationPipeline: APPLY: Duvar k+ó-ƒ-¦d-¦ uygulan-¦yor (HOME).
+11-25 13:37:36.576 26945 27184 I RotationPipeline: SUCCESS: Otomatik de-ƒi+ƒim ba+ƒar-¦l-¦: The Mill -+ NGA.
+11-25 13:37:36.576 26945 27184 I WallpaperStudioQA: rotation_run ok=true stage=SUCCESS provider=nga item=1201 target=HOME msg=Otomatik de-ƒi+ƒim ba+ƒar-¦l-¦: The Mill -+ NGA.
+--------- beginning of main
+11-25 13:38:51.321 26945 27173 I RotationPipeline: CONFIG: Ayarlar okundu: 6 saatte bir, Dengeli sa-ƒlay-¦c-¦ da-ƒ-¦l-¦m-¦.
+11-25 13:38:51.322 26945 27173 I RotationPipeline: CONSTRAINTS: +çevrimd-¦+ƒ-¦; yerel adaylar aranacak.
+11-25 13:38:51.322 26945 27173 I RotationPipeline: SOURCES: Se+ºili kaynaklar: met, cleveland, nga, artic, vam, rijks, nasa
+11-25 13:38:51.341 26945 27178 I RotationPipeline: source met: search empty, using verified featured set
+11-25 13:38:51.636 26945 28319 I RotationPipeline: METADATA: 7 uygun eser bulundu.
+11-25 13:38:51.637 26945 28319 I RotationPipeline: URL: G+¦rsel adresi +º+¦z++mlendi: NASA.
+11-25 13:38:51.637 26945 28319 I RotationPipeline: DOWNLOAD: G+¦rsel indiriliyor: NASA.
+11-25 13:38:51.639 26945 28319 I RotationPipeline: DOWNLOAD: G+¦rsel indiriliyor: NGA.
+11-25 13:38:51.640 26945 28319 I RotationPipeline: VALIDATE: G+¦rsel do-ƒruland-¦: 4096x3131, 3849 KB.
+11-25 13:38:51.640 26945 28319 I RotationPipeline: APPLY: Duvar k+ó-ƒ-¦d-¦ uygulan-¦yor (HOME).
+11-25 13:38:52.288 26945 28319 I RotationPipeline: SUCCESS: Otomatik de-ƒi+ƒim ba+ƒar-¦l-¦: Argenteuil -+ NGA.
+11-25 13:38:52.288 26945 28319 I WallpaperStudioQA: rotation_run ok=true stage=SUCCESS provider=nga item=52186 target=HOME msg=Otomatik de-ƒi+ƒim ba+ƒar-¦l-¦: Argenteuil -+ NGA.

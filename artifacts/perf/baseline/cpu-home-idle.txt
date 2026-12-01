@@ -1,0 +1,2 @@
+18721 u0_a512      10 -10 6.5G 248M 114M S  0.0   3.2   0:29.68 com.wallpaperstudio.app
+18721 u0_a512      10 -10 6.5G 248M 114M S  0.0   3.2   0:29.68 com.wallpaperstudio.app

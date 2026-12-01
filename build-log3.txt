@@ -1,0 +1,490 @@
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+> Task :app:checkKotlinGradlePluginConfigurationErrors
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:generateDebugBuildConfig FROM-CACHE
+> Task :app:generateDebugResValues FROM-CACHE
+> Task :app:mapDebugSourceSetPaths
+> Task :app:generateDebugResources FROM-CACHE
+> Task :app:checkDebugAarMetadata
+> Task :app:mergeDebugResources FROM-CACHE
+> Task :app:packageDebugResources FROM-CACHE
+> Task :app:parseDebugLocalResources FROM-CACHE
+> Task :app:createDebugCompatibleScreenManifests
+> Task :app:extractDeepLinksDebug FROM-CACHE
+> Task :app:processDebugMainManifest FROM-CACHE
+> Task :app:processDebugManifest FROM-CACHE
+> Task :app:processDebugManifestForPackage FROM-CACHE
+> Task :app:processDebugResources FROM-CACHE
+> Task :app:javaPreCompileDebug FROM-CACHE
+> Task :app:preDebugUnitTestBuild UP-TO-DATE
+> Task :app:javaPreCompileDebugUnitTest FROM-CACHE
+> Task :app:preDebugAndroidTestBuild SKIPPED
+> Task :app:generateDebugAndroidTestResValues FROM-CACHE
+> Task :app:extractProguardFiles
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :app:mergeDebugShaders
+> Task :app:compileDebugShaders NO-SOURCE
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :app:mergeDebugAssets
+> Task :app:compressDebugAssets FROM-CACHE
+> Task :app:desugarDebugFileDependencies FROM-CACHE
+> Task :app:mergeDebugJniLibFolders
+> Task :app:mergeDebugNativeLibs
+> Task :app:validateSigningDebug
+> Task :app:checkDebugDuplicateClasses
+> Task :app:writeDebugAppMetadata
+> Task :app:stripDebugDebugSymbols
+> Task :app:mergeExtDexDebug FROM-CACHE
+> Task :app:mergeLibDexDebug FROM-CACHE
+> Task :app:writeDebugSigningConfigVersions
+> Task :app:kaptGenerateStubsDebugKotlin
+> Task :app:kaptDebugKotlin
+
+> Task :app:compileDebugKotlin
+w: file:///C:/Users/Administrator/Documents/Projeler/WallpaperStudio/app/src/main/java/com/wallpaperstudio/app/ui/screens/CollectionDetailScreen.kt:45:5 Parameter 'onAddWallpaper' is never used
+w: file:///C:/Users/Administrator/Documents/Projeler/WallpaperStudio/app/src/main/java/com/wallpaperstudio/app/ui/screens/CollectionsScreen.kt:59:9 Variable 'context' is never used
+w: file:///C:/Users/Administrator/Documents/Projeler/WallpaperStudio/app/src/main/java/com/wallpaperstudio/app/ui/screens/DailyArtGalleryScreen.kt:51:5 Parameter 'onOpenWallpaper' is never used
+w: file:///C:/Users/Administrator/Documents/Projeler/WallpaperStudio/app/src/main/java/com/wallpaperstudio/app/ui/screens/DepthPreviewScreen.kt:74:9 Variable 'previewX' is never used
+w: file:///C:/Users/Administrator/Documents/Projeler/WallpaperStudio/app/src/main/java/com/wallpaperstudio/app/ui/screens/DepthPreviewScreen.kt:75:9 Variable 'previewY' is never used
+w: file:///C:/Users/Administrator/Documents/Projeler/WallpaperStudio/app/src/main/java/com/wallpaperstudio/app/ui/screens/ProfileScreen.kt:67:9 Variable 'scope' is never used
+w: file:///C:/Users/Administrator/Documents/Projeler/WallpaperStudio/app/src/main/java/com/wallpaperstudio/app/ui/screens/WallpaperDetailScreen.kt:82:5 Parameter 'onOpenCollections' is never used
+w: file:///C:/Users/Administrator/Documents/Projeler/WallpaperStudio/app/src/main/java/com/wallpaperstudio/app/ui/screens/WallpaperDetailScreen.kt:108:44 'ArrowBack: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Rounded.ArrowBack
+w: file:///C:/Users/Administrator/Documents/Projeler/WallpaperStudio/app/src/main/java/com/wallpaperstudio/app/ui/screens/WallpaperDetailScreen.kt:244:32 'ArrowBack: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Rounded.ArrowBack
+w: file:///C:/Users/Administrator/Documents/Projeler/WallpaperStudio/app/src/main/java/com/wallpaperstudio/app/ui/screens/WallpaperDetailScreen.kt:285:9 Variable 'context' is never used
+w: file:///C:/Users/Administrator/Documents/Projeler/WallpaperStudio/app/src/main/java/com/wallpaperstudio/app/ui/theme/Theme.kt:70:20 'setter for statusBarColor: Int' is deprecated. Deprecated in Java
+w: file:///C:/Users/Administrator/Documents/Projeler/WallpaperStudio/app/src/main/java/com/wallpaperstudio/app/ui/theme/Theme.kt:71:20 'setter for navigationBarColor: Int' is deprecated. Deprecated in Java
+w: file:///C:/Users/Administrator/Documents/Projeler/WallpaperStudio/app/src/main/java/com/wallpaperstudio/app/ui/viewmodel/HomeViewModel.kt:18:5 Parameter 'favRepo' is never used
+
+> Task :app:compileDebugJavaWithJavac FAILED
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\AppDatabase_Impl.java:28: error: cannot find symbol
+public final class AppDatabase_Impl extends AppDatabase {
+                                            ^
+  symbol: class AppDatabase
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\AppDatabase_Impl.java:29: error: cannot find symbol
+  private volatile FavoriteDao _favoriteDao;
+                   ^
+  symbol:   class FavoriteDao
+  location: class AppDatabase_Impl
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\AppDatabase_Impl.java:31: error: cannot find symbol
+  private volatile CollectionDao _collectionDao;
+                   ^
+  symbol:   class CollectionDao
+  location: class AppDatabase_Impl
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\AppDatabase_Impl.java:33: error: cannot find symbol
+  private volatile CollectionWallpaperDao _collectionWallpaperDao;
+                   ^
+  symbol:   class CollectionWallpaperDao
+  location: class AppDatabase_Impl
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\AppDatabase_Impl.java:35: error: cannot find symbol
+  private volatile WallpaperDao _wallpaperDao;
+                   ^
+  symbol:   class WallpaperDao
+  location: class AppDatabase_Impl
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\AppDatabase_Impl.java:222: error: cannot find symbol
+  public FavoriteDao favoriteDao() {
+         ^
+  symbol:   class FavoriteDao
+  location: class AppDatabase_Impl
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\AppDatabase_Impl.java:236: error: cannot find symbol
+  public CollectionDao collectionDao() {
+         ^
+  symbol:   class CollectionDao
+  location: class AppDatabase_Impl
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\AppDatabase_Impl.java:250: error: cannot find symbol
+  public CollectionWallpaperDao collectionWallpaperDao() {
+         ^
+  symbol:   class CollectionWallpaperDao
+  location: class AppDatabase_Impl
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\AppDatabase_Impl.java:264: error: cannot find symbol
+  public WallpaperDao wallpaperDao() {
+         ^
+  symbol:   class WallpaperDao
+  location: class AppDatabase_Impl
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\CollectionDao_Impl.java:31: error: cannot find symbol
+public final class CollectionDao_Impl implements CollectionDao {
+                                                 ^
+  symbol: class CollectionDao
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\CollectionDao_Impl.java:34: error: cannot find symbol
+  private final EntityInsertionAdapter<CollectionEntity> __insertionAdapterOfCollectionEntity;
+                                       ^
+  symbol:   class CollectionEntity
+  location: class CollectionDao_Impl
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\CollectionDao_Impl.java:80: error: cannot find symbol
+  public Object insert(final CollectionEntity entity,
+                             ^
+  symbol:   class CollectionEntity
+  location: class CollectionDao_Impl
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\CollectionDao_Impl.java:156: error: cannot find symbol
+  public Flow<List<CollectionEntity>> observeAll() {
+                   ^
+  symbol:   class CollectionEntity
+  location: class CollectionDao_Impl
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\CollectionWallpaperDao_Impl.java:33: error: cannot find symbol
+public final class CollectionWallpaperDao_Impl implements CollectionWallpaperDao {
+                                                          ^
+  symbol: class CollectionWallpaperDao
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\CollectionWallpaperDao_Impl.java:36: error: cannot find symbol
+  private final EntityInsertionAdapter<CollectionWallpaperEntity> __insertionAdapterOfCollectionWallpaperEntity;
+                                       ^
+  symbol:   class CollectionWallpaperEntity
+  location: class CollectionWallpaperDao_Impl
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\CollectionWallpaperDao_Impl.java:78: error: cannot find symbol
+  public Object insert(final CollectionWallpaperEntity entity,
+                             ^
+  symbol:   class CollectionWallpaperEntity
+  location: class CollectionWallpaperDao_Impl
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\FavoriteDao_Impl.java:33: error: cannot find symbol
+public final class FavoriteDao_Impl implements FavoriteDao {
+                                               ^
+  symbol: class FavoriteDao
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\FavoriteDao_Impl.java:36: error: cannot find symbol
+  private final EntityInsertionAdapter<FavoriteEntity> __insertionAdapterOfFavoriteEntity;
+                                       ^
+  symbol:   class FavoriteEntity
+  location: class FavoriteDao_Impl
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\FavoriteDao_Impl.java:67: error: cannot find symbol
+  public Object insert(final FavoriteEntity entity, final Continuation<? super Unit> $completion) {
+                             ^
+  symbol:   class FavoriteEntity
+  location: class FavoriteDao_Impl
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\FavoriteDao_Impl.java:110: error: cannot find symbol
+  public Flow<List<FavoriteEntity>> observeAll() {
+                   ^
+  symbol:   class FavoriteEntity
+  location: class FavoriteDao_Impl
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\WallpaperDao_Impl.java:31: error: cannot find symbol
+public final class WallpaperDao_Impl implements WallpaperDao {
+                                                ^
+  symbol: class WallpaperDao
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\WallpaperDao_Impl.java:34: error: cannot find symbol
+  private final EntityInsertionAdapter<WallpaperEntity> __insertionAdapterOfWallpaperEntity;
+                                       ^
+  symbol:   class WallpaperEntity
+  location: class WallpaperDao_Impl
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\WallpaperDao_Impl.java:89: error: cannot find symbol
+  public Object upsert(final WallpaperEntity entity, final Continuation<? super Unit> $completion) {
+                             ^
+  symbol:   class WallpaperEntity
+  location: class WallpaperDao_Impl
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\WallpaperDao_Impl.java:107: error: cannot find symbol
+  public Object getById(final long id, final Continuation<? super WallpaperEntity> $completion) {
+                                                                  ^
+  symbol:   class WallpaperEntity
+  location: class WallpaperDao_Impl
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\WallpaperDao_Impl.java:194: error: cannot find symbol
+  public Flow<List<WallpaperEntity>> observeDownloaded() {
+                   ^
+  symbol:   class WallpaperEntity
+  location: class WallpaperDao_Impl
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\AppDatabase_Impl.java:37: error: method does not override or implement a method from a supertype
+  @Override
+  ^
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\AppDatabase_Impl.java:57: error: cannot find symbol
+        final List<? extends RoomDatabase.Callback> _callbacks = mCallbacks;
+                                                                 ^
+  symbol: variable mCallbacks
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\AppDatabase_Impl.java:67: error: cannot find symbol
+        final List<? extends RoomDatabase.Callback> _callbacks = mCallbacks;
+                                                                 ^
+  symbol: variable mCallbacks
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\AppDatabase_Impl.java:77: error: cannot find symbol
+        mDatabase = db;
+        ^
+  symbol: variable mDatabase
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\AppDatabase_Impl.java:78: error: cannot find symbol
+        internalInitInvalidationTracker(db);
+        ^
+  symbol: method internalInitInvalidationTracker(SupportSQLiteDatabase)
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\AppDatabase_Impl.java:79: error: cannot find symbol
+        final List<? extends RoomDatabase.Callback> _callbacks = mCallbacks;
+                                                                 ^
+  symbol: variable mCallbacks
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\AppDatabase_Impl.java:167: error: method does not override or implement a method from a supertype
+  @Override
+  ^
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\AppDatabase_Impl.java:172: error: no suitable constructor found for InvalidationTracker(AppDatabase_Impl,HashMap<String,String>,HashMap<String,Set<String>>,String,String,String,String)
+    return new InvalidationTracker(this, _shadowTablesMap, _viewTables, "favorites","collections","collection_wallpapers","wallpapers");
+           ^
+    constructor InvalidationTracker.InvalidationTracker(RoomDatabase,Map<String,String>,Map<String,Set<String>>,String...) is not applicable
+      (argument mismatch; AppDatabase_Impl cannot be converted to RoomDatabase)
+    constructor InvalidationTracker.InvalidationTracker(RoomDatabase,String...) is not applicable
+      (argument mismatch; AppDatabase_Impl cannot be converted to RoomDatabase)
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\AppDatabase_Impl.java:175: error: method does not override or implement a method from a supertype
+  @Override
+  ^
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\AppDatabase_Impl.java:177: error: cannot find symbol
+    super.assertNotMainThread();
+    ^
+  symbol:   variable super
+  location: class AppDatabase_Impl
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\AppDatabase_Impl.java:178: error: cannot find symbol
+    final SupportSQLiteDatabase _db = super.getOpenHelper().getWritableDatabase();
+                                      ^
+  symbol:   variable super
+  location: class AppDatabase_Impl
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\AppDatabase_Impl.java:180: error: cannot find symbol
+      super.beginTransaction();
+      ^
+  symbol:   variable super
+  location: class AppDatabase_Impl
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\AppDatabase_Impl.java:185: error: cannot find symbol
+      super.setTransactionSuccessful();
+      ^
+  symbol:   variable super
+  location: class AppDatabase_Impl
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\AppDatabase_Impl.java:187: error: cannot find symbol
+      super.endTransaction();
+      ^
+  symbol:   variable super
+  location: class AppDatabase_Impl
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\AppDatabase_Impl.java:195: error: method does not override or implement a method from a supertype
+  @Override
+  ^
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\AppDatabase_Impl.java:199: error: cannot find symbol
+    _typeConvertersMap.put(FavoriteDao.class, FavoriteDao_Impl.getRequiredConverters());
+                           ^
+  symbol:   class FavoriteDao
+  location: class AppDatabase_Impl
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\AppDatabase_Impl.java:200: error: cannot find symbol
+    _typeConvertersMap.put(CollectionDao.class, CollectionDao_Impl.getRequiredConverters());
+                           ^
+  symbol:   class CollectionDao
+  location: class AppDatabase_Impl
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\AppDatabase_Impl.java:201: error: cannot find symbol
+    _typeConvertersMap.put(CollectionWallpaperDao.class, CollectionWallpaperDao_Impl.getRequiredConverters());
+                           ^
+  symbol:   class CollectionWallpaperDao
+  location: class AppDatabase_Impl
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\AppDatabase_Impl.java:202: error: cannot find symbol
+    _typeConvertersMap.put(WallpaperDao.class, WallpaperDao_Impl.getRequiredConverters());
+                           ^
+  symbol:   class WallpaperDao
+  location: class AppDatabase_Impl
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\AppDatabase_Impl.java:206: error: method does not override or implement a method from a supertype
+  @Override
+  ^
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\AppDatabase_Impl.java:213: error: method does not override or implement a method from a supertype
+  @Override
+  ^
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\AppDatabase_Impl.java:221: error: method does not override or implement a method from a supertype
+  @Override
+  ^
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\AppDatabase_Impl.java:228: error: incompatible types: AppDatabase_Impl cannot be converted to RoomDatabase
+          _favoriteDao = new FavoriteDao_Impl(this);
+                                              ^
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\AppDatabase_Impl.java:235: error: method does not override or implement a method from a supertype
+  @Override
+  ^
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\AppDatabase_Impl.java:242: error: incompatible types: AppDatabase_Impl cannot be converted to RoomDatabase
+          _collectionDao = new CollectionDao_Impl(this);
+                                                  ^
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\AppDatabase_Impl.java:249: error: method does not override or implement a method from a supertype
+  @Override
+  ^
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\AppDatabase_Impl.java:256: error: incompatible types: AppDatabase_Impl cannot be converted to RoomDatabase
+          _collectionWallpaperDao = new CollectionWallpaperDao_Impl(this);
+                                                                    ^
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\AppDatabase_Impl.java:263: error: method does not override or implement a method from a supertype
+  @Override
+  ^
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\AppDatabase_Impl.java:270: error: incompatible types: AppDatabase_Impl cannot be converted to RoomDatabase
+          _wallpaperDao = new WallpaperDao_Impl(this);
+                                                ^
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\CollectionDao_Impl.java:42: error: cannot find symbol
+    this.__insertionAdapterOfCollectionEntity = new EntityInsertionAdapter<CollectionEntity>(__db) {
+                                                                           ^
+  symbol:   class CollectionEntity
+  location: class CollectionDao_Impl
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\CollectionDao_Impl.java:51: error: cannot find symbol
+          @NonNull final CollectionEntity entity) {
+                         ^
+  symbol: class CollectionEntity
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\CollectionDao_Impl.java:42: error: methods insert(Iterable<? extends T>) from EntityInsertionAdapter<CollectionEntity> and insert(T) from EntityInsertionAdapter<CollectionEntity> are inherited with the same signature
+    this.__insertionAdapterOfCollectionEntity = new EntityInsertionAdapter<CollectionEntity>(__db) {
+                                                                                                   ^
+  where T is a type-variable:
+    T extends Object declared in class EntityInsertionAdapter
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\CollectionDao_Impl.java:79: error: method does not override or implement a method from a supertype
+  @Override
+  ^
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\CollectionDao_Impl.java:98: error: method does not override or implement a method from a supertype
+  @Override
+  ^
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\CollectionDao_Impl.java:130: error: method does not override or implement a method from a supertype
+  @Override
+  ^
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\CollectionDao_Impl.java:155: error: method does not override or implement a method from a supertype
+  @Override
+  ^
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\CollectionDao_Impl.java:159: error: cannot find symbol
+    return CoroutinesRoom.createFlow(__db, false, new String[] {"collections"}, new Callable<List<CollectionEntity>>() {
+                                                                                                  ^
+  symbol:   class CollectionEntity
+  location: class CollectionDao_Impl
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\CollectionDao_Impl.java:162: error: cannot find symbol
+      public List<CollectionEntity> call() throws Exception {
+                  ^
+  symbol: class CollectionEntity
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\CollectionDao_Impl.java:168: error: cannot find symbol
+          final List<CollectionEntity> _result = new ArrayList<CollectionEntity>(_cursor.getCount());
+                     ^
+  symbol: class CollectionEntity
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\CollectionDao_Impl.java:168: error: cannot find symbol
+          final List<CollectionEntity> _result = new ArrayList<CollectionEntity>(_cursor.getCount());
+                                                               ^
+  symbol: class CollectionEntity
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\CollectionDao_Impl.java:170: error: cannot find symbol
+            final CollectionEntity _item;
+                  ^
+  symbol: class CollectionEntity
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\CollectionDao_Impl.java:181: error: cannot find symbol
+            _item = new CollectionEntity(_tmpId,_tmpName,_tmpCreatedAt);
+                        ^
+  symbol: class CollectionEntity
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\CollectionDao_Impl.java:159: error: incompatible types: <anonymous Callable<List<CollectionEntity>>> cannot be converted to Callable<Object>
+    return CoroutinesRoom.createFlow(__db, false, new String[] {"collections"}, new Callable<List<CollectionEntity>>() {
+                                                                                ^
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\CollectionWallpaperDao_Impl.java:44: error: cannot find symbol
+    this.__insertionAdapterOfCollectionWallpaperEntity = new EntityInsertionAdapter<CollectionWallpaperEntity>(__db) {
+                                                                                    ^
+  symbol:   class CollectionWallpaperEntity
+  location: class CollectionWallpaperDao_Impl
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\CollectionWallpaperDao_Impl.java:53: error: cannot find symbol
+          @NonNull final CollectionWallpaperEntity entity) {
+                         ^
+  symbol: class CollectionWallpaperEntity
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\CollectionWallpaperDao_Impl.java:44: error: methods insert(Iterable<? extends T>) from EntityInsertionAdapter<CollectionWallpaperEntity> and insert(T) from EntityInsertionAdapter<CollectionWallpaperEntity> are inherited with the same signature
+    this.__insertionAdapterOfCollectionWallpaperEntity = new EntityInsertionAdapter<CollectionWallpaperEntity>(__db) {
+                                                                                                                     ^
+  where T is a type-variable:
+    T extends Object declared in class EntityInsertionAdapter
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\CollectionWallpaperDao_Impl.java:77: error: method does not override or implement a method from a supertype
+  @Override
+  ^
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\CollectionWallpaperDao_Impl.java:96: error: method does not override or implement a method from a supertype
+  @Override
+  ^
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\CollectionWallpaperDao_Impl.java:124: error: method does not override or implement a method from a supertype
+  @Override
+  ^
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\CollectionWallpaperDao_Impl.java:150: error: method does not override or implement a method from a supertype
+  @Override
+  ^
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\CollectionWallpaperDao_Impl.java:185: error: method does not override or implement a method from a supertype
+  @Override
+  ^
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\CollectionWallpaperDao_Impl.java:222: error: method does not override or implement a method from a supertype
+  @Override
+  ^
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\FavoriteDao_Impl.java:42: error: cannot find symbol
+    this.__insertionAdapterOfFavoriteEntity = new EntityInsertionAdapter<FavoriteEntity>(__db) {
+                                                                         ^
+  symbol:   class FavoriteEntity
+  location: class FavoriteDao_Impl
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\FavoriteDao_Impl.java:51: error: cannot find symbol
+          @NonNull final FavoriteEntity entity) {
+                         ^
+  symbol: class FavoriteEntity
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\FavoriteDao_Impl.java:42: error: methods insert(Iterable<? extends T>) from EntityInsertionAdapter<FavoriteEntity> and insert(T) from EntityInsertionAdapter<FavoriteEntity> are inherited with the same signature
+    this.__insertionAdapterOfFavoriteEntity = new EntityInsertionAdapter<FavoriteEntity>(__db) {
+                                                                                               ^
+  where T is a type-variable:
+    T extends Object declared in class EntityInsertionAdapter
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\FavoriteDao_Impl.java:66: error: method does not override or implement a method from a supertype
+  @Override
+  ^
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\FavoriteDao_Impl.java:84: error: method does not override or implement a method from a supertype
+  @Override
+  ^
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\FavoriteDao_Impl.java:109: error: method does not override or implement a method from a supertype
+  @Override
+  ^
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\FavoriteDao_Impl.java:113: error: cannot find symbol
+    return CoroutinesRoom.createFlow(__db, false, new String[] {"favorites"}, new Callable<List<FavoriteEntity>>() {
+                                                                                                ^
+  symbol:   class FavoriteEntity
+  location: class FavoriteDao_Impl
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\FavoriteDao_Impl.java:116: error: cannot find symbol
+      public List<FavoriteEntity> call() throws Exception {
+                  ^
+  symbol: class FavoriteEntity
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\FavoriteDao_Impl.java:121: error: cannot find symbol
+          final List<FavoriteEntity> _result = new ArrayList<FavoriteEntity>(_cursor.getCount());
+                     ^
+  symbol: class FavoriteEntity
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\FavoriteDao_Impl.java:121: error: cannot find symbol
+          final List<FavoriteEntity> _result = new ArrayList<FavoriteEntity>(_cursor.getCount());
+                                                             ^
+  symbol: class FavoriteEntity
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\FavoriteDao_Impl.java:123: error: cannot find symbol
+            final FavoriteEntity _item;
+                  ^
+  symbol: class FavoriteEntity
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\FavoriteDao_Impl.java:128: error: cannot find symbol
+            _item = new FavoriteEntity(_tmpWallpaperId,_tmpAddedAt);
+                        ^
+  symbol: class FavoriteEntity
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\FavoriteDao_Impl.java:113: error: incompatible types: <anonymous Callable<List<FavoriteEntity>>> cannot be converted to Callable<Object>
+    return CoroutinesRoom.createFlow(__db, false, new String[] {"favorites"}, new Callable<List<FavoriteEntity>>() {
+                                                                              ^
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\FavoriteDao_Impl.java:144: error: method does not override or implement a method from a supertype
+  @Override
+  ^
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\FavoriteDao_Impl.java:181: error: method does not override or implement a method from a supertype
+  @Override
+  ^
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\WallpaperDao_Impl.java:38: error: cannot find symbol
+    this.__insertionAdapterOfWallpaperEntity = new EntityInsertionAdapter<WallpaperEntity>(__db) {
+                                                                          ^
+  symbol:   class WallpaperEntity
+  location: class WallpaperDao_Impl
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\WallpaperDao_Impl.java:47: error: cannot find symbol
+          @NonNull final WallpaperEntity entity) {
+                         ^
+  symbol: class WallpaperEntity
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\WallpaperDao_Impl.java:38: error: methods insert(Iterable<? extends T>) from EntityInsertionAdapter<WallpaperEntity> and insert(T) from EntityInsertionAdapter<WallpaperEntity> are inherited with the same signature
+    this.__insertionAdapterOfWallpaperEntity = new EntityInsertionAdapter<WallpaperEntity>(__db) {
+                                                                                                 ^
+  where T is a type-variable:
+    T extends Object declared in class EntityInsertionAdapter
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\WallpaperDao_Impl.java:88: error: method does not override or implement a method from a supertype
+  @Override
+  ^
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\WallpaperDao_Impl.java:106: error: method does not override or implement a method from a supertype
+  @Override
+  ^
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\WallpaperDao_Impl.java:113: error: cannot find symbol
+    return CoroutinesRoom.execute(__db, false, _cancellationSignal, new Callable<WallpaperEntity>() {
+                                                                                 ^
+  symbol:   class WallpaperEntity
+  location: class WallpaperDao_Impl
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\WallpaperDao_Impl.java:116: error: cannot find symbol
+      public WallpaperEntity call() throws Exception {
+             ^
+  symbol: class WallpaperEntity
+C:\Users\Administrator\Documents\Projeler\WallpaperStudio\app\build\generated\source\kapt\debug\com\wallpaperstudio\app\data\local\WallpaperDao_Impl.java:130: error: cannot find symbol
+          final WallpaperEntity _result;
+                ^
+  symbol: class WallpaperEntity
+Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
+100 errors
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:compileDebugJavaWithJavac'.
+> Compilation failed; see the compiler error output for details.
+
+* Try:
+> Run with --info option to get more log output.
+> Run with --scan to get full insights.
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.9/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 20s
+36 actionable tasks: 18 executed, 18 from cache

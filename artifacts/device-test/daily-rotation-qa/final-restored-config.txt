@@ -1,0 +1,8 @@
+--------- beginning of main
+11-25 13:50:06.107  4712  4805 I WallpaperStudioQA: rotation_setup enabled=true sources=[nasa, wallhaven, inaturalist, polyhaven] categories=[] freq=6 strategy=BALANCED wifi=false
+11-25 13:50:08.210  4712  4790 I WallpaperStudioQA: diag_legacy enabled=true source=MUSEUM interval=12 home=true lock=true wifi=false pauseBattery=true
+11-25 13:50:08.210  4712  4790 I WallpaperStudioQA: diag_daily enabled=true sources=[nasa, wallhaven, inaturalist, polyhaven] categories=[] freq=6 strategy=BALANCED wifi=false mobile=true maxBytes=26214400 targetHome=true targetLock=false
+11-25 13:50:08.211  4712  4790 I WallpaperStudioQA: diag_device powerSave=false online=true wifi=true cellular=false
+11-25 13:50:08.213  4712  4790 I WallpaperStudioQA: diag_work id=b241f389-c9a8-4e9f-9c73-c91f0579dd5b state=ENQUEUED attempt=0 tags=[com.wallpaperstudio.app.worker.AutoChangeWorker, config_v2:h=6:w=false:p=inaturalist+nasa+polyhaven+wallhaven, pool=inaturalist+nasa+polyhaven+wallhaven] output={}
+11-25 13:50:08.215  4712  4790 I WallpaperStudioQA: diag_history count=17 recent=[vam/O258724@1795603579973, artic/64818@1795603406361, vam/O78207@1795603225909, cleveland/160885@1795603184386, nga/52186@1795603132286, nga/1201@1795603056573, met/436535@1795602915587, met/436535@1795602832262]
+11-25 13:50:08.215  4712  4790 I WallpaperStudioQA: diag_status stage=SUCCESS ok=true at=1795603579977 provider=vam item=O258724 target=HOME msg=Otomatik de-ƒi+ƒim ba+ƒar-¦l-¦: Strawberry Thief -+ V&A.

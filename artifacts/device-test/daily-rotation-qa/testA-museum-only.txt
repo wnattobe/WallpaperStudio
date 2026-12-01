@@ -1,0 +1,10 @@
+--------- beginning of main
+11-25 13:12:14.022 13664 13748 I WallpaperStudioQA: rotation_setup enabled=true sources=[met, cleveland, nga, artic, vam, rijks] categories=[] freq=6 strategy=BALANCED wifi=false
+11-25 13:12:27.213 13664 13792 I WallpaperStudioQA: rotation_run ok=true stage=SUCCESS provider=rijks item=200105905 target=HOME msg=Otomatik de-ƒi+ƒim ba+ƒar-¦l-¦: Portraits of Surinamese Girls -+ Rijksmuseum.
+--------- beginning of main
+11-25 13:13:28.820 13664 13792 I WallpaperStudioQA: diag_legacy enabled=true source=MUSEUM interval=12 home=true lock=true wifi=false pauseBattery=true
+11-25 13:13:28.821 13664 13792 I WallpaperStudioQA: diag_daily enabled=true sources=[met, cleveland, nga, artic, vam, rijks] categories=[] freq=6 strategy=BALANCED wifi=false mobile=true maxBytes=26214400 targetHome=true targetLock=false
+11-25 13:13:28.821 13664 13792 I WallpaperStudioQA: diag_device powerSave=false online=true wifi=true cellular=false
+11-25 13:13:28.823 13664 13792 I WallpaperStudioQA: diag_work id=b241f389-c9a8-4e9f-9c73-c91f0579dd5b state=ENQUEUED attempt=0 tags=[config_v2:h=6:w=false:p=artic+cleveland+met+nga+rijks+vam, com.wallpaperstudio.app.worker.AutoChangeWorker, pool=artic+cleveland+met+nga+rijks+vam] output={}
+11-25 13:13:28.825 13664 13792 I WallpaperStudioQA: diag_history count=2 recent=[rijks/200105905@1795601547206, wallhaven/21jkkg@1795580927664]
+11-25 13:13:28.826 13664 13792 I WallpaperStudioQA: diag_status stage=SUCCESS ok=true at=1795601547213 provider=rijks item=200105905 target=HOME msg=Otomatik de-ƒi+ƒim ba+ƒar-¦l-¦: Portraits of Surinamese Girls -+ Rijksmuseum.

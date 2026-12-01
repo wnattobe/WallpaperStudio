@@ -1,0 +1,6 @@
+11-27 23:39:33.350 27473 27552 I WallpaperStudioQA: rotation_setup enabled=true sources=[nga, cleveland] categories=[] freq=6 strategy=BALANCED wifi=false home=true lock=true
+11-27 23:39:35.471 27473 27536 I WallpaperStudioQA: diag_canonical enabled=true sources=[nga, cleveland] local=[] categories=[] freq=6 strategy=BALANCED wifi=false mobile=true maxBytes=26214400 targetHome=true targetLock=true
+11-27 23:39:35.472 27473 27536 I WallpaperStudioQA: diag_device powerSave=false online=true wifi=true cellular=false
+11-27 23:39:35.473 27473 27536 I WallpaperStudioQA: diag_work id=9440b762-a23e-4d79-a070-2395bdeafefe state=ENQUEUED attempt=0 tags=[com.wallpaperstudio.app.worker.AutoChangeWorker, pool=cleveland+nga, config_v3:h=6:w=false:p=cleveland+nga] output={}
+11-27 23:39:35.482 27473 27536 I WallpaperStudioQA: diag_history count=3 recent=[daily_art/102@1795811662863, nga/46626@1795810818847, cleveland/110180@1795638797983]
+11-27 23:39:35.486 27473 27536 I WallpaperStudioQA: diag_status stage=SUCCESS ok=true at=1795811662868 provider=daily_art item=daily_art:102 target=BOTH msg=Otomatik de-ƒi+ƒim ba+ƒar-¦l-¦: Moonlight, Wood Island Light -+ daily_art.

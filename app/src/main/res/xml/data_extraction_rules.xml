@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Android 12+ backup / device-to-device transfer rules.
+
+    API keys live in secure_credentials/ encrypted with a Keystore key that is
+    device-bound and never transferred, so the ciphertext is excluded from both
+    cloud backup and device transfer. The user re-enters the key on the new
+    device through Profile → Settings → API Providers.
+-->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="file" path="secure_credentials/" />
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="file" path="secure_credentials/" />
+    </device-transfer>
+</data-extraction-rules>

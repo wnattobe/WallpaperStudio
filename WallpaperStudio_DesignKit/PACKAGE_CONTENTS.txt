@@ -1,0 +1,17 @@
+Wallpaper Studio Design Kit
+
+README.md
+prompts/ANDROID_IMPLEMENTATION_PROMPT_TR.md
+prompts/ART_AND_LIVE_WALLPAPER_PROMPTS.md
+prompts/README_PROMPTS.md
+docs/PRODUCT_BRIEF.md
+docs/SCREEN_SPEC.md
+docs/DESIGN_TOKENS.md
+docs/TECHNICAL_NOTES.md
+docs/ACCEPTANCE_CHECKLIST.md
+design_refs/01_home_screen_reference.png
+design_refs/02_overall_concept_moodboard.png
+design_refs/03_screen_overview_board.png
+design_refs/04_ui_and_feature_board.png
+design_refs/05_extended_screen_system_board.png
+design_refs/06_design_package_collage.png

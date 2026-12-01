@@ -1,0 +1,13 @@
+--------- beginning of main
+11-25 13:32:23.201 23979 24084 I WallpaperStudioQA: rotation_setup enabled=true sources=[smithsonian] categories=[] freq=6 strategy=BALANCED wifi=false
+11-25 13:32:25.312 23979 24082 I RotationPipeline: CONFIG: Ayarlar okundu: 6 saatte bir, Dengeli sa-ƒlay-¦c-¦ da-ƒ-¦l-¦m-¦.
+11-25 13:32:25.314 23979 24082 I RotationPipeline: CONSTRAINTS: A-ƒ kullan-¦labilir.
+11-25 13:32:25.315 23979 24082 I RotationPipeline: SOURCES: Se+ºili kaynaklar: smithsonian (yaln-¦zca m++zeler)
+11-25 13:32:25.315 23979 24082 I RotationPipeline: METADATA: Kaynakta kullan-¦labilir eser bulunamad-¦: smithsonian (etkin de-ƒil veya anahtar yok)
+11-25 13:32:25.316 23979 24082 I WallpaperStudioQA: rotation_run ok=false stage=METADATA provider= item= target= msg=Kaynakta kullan-¦labilir eser bulunamad-¦: smithsonian (etkin de-ƒil veya anahtar yok)
+11-25 13:32:37.404 23979 24080 I WallpaperStudioQA: diag_legacy enabled=true source=MUSEUM interval=12 home=true lock=true wifi=false pauseBattery=true
+11-25 13:32:37.404 23979 24080 I WallpaperStudioQA: diag_daily enabled=true sources=[smithsonian] categories=[] freq=6 strategy=BALANCED wifi=false mobile=true maxBytes=26214400 targetHome=true targetLock=false
+11-25 13:32:37.404 23979 24080 I WallpaperStudioQA: diag_device powerSave=false online=true wifi=true cellular=false
+11-25 13:32:37.406 23979 24080 I WallpaperStudioQA: diag_work id=b241f389-c9a8-4e9f-9c73-c91f0579dd5b state=ENQUEUED attempt=0 tags=[config_v2:h=6:w=false:p=smithsonian, com.wallpaperstudio.app.worker.AutoChangeWorker, pool=smithsonian] output={}
+11-25 13:32:37.415 23979 24080 I WallpaperStudioQA: diag_history count=8 recent=[rijks/200106079@1795602560290, cleveland/149112@1795602517092, nasa/PIA11749@1795602470515, nga/52186@1795602428192, artic/151363@1795601991103, vam/O248728@1795601736406, rijks/200105905@1795601547206, wallhaven/21jkkg@1795580927664]
+11-25 13:32:37.416 23979 24080 I WallpaperStudioQA: diag_status stage=METADATA ok=false at=1795602745315 provider= item= target= msg=Kaynakta kullan-¦labilir eser bulunamad-¦: smithsonian (etkin de-ƒil veya anahtar yok)

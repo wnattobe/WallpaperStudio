@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Live wallpaper metadata. thumb is omitted on purpose: the system shows
+     the animated preview without a static thumbnail, and the service exposes
+     the required settings activity through the picker only. -->
+<wallpaper xmlns:android="http://schemas.android.com/apk/res/android"
+    android:description="@string/live_wallpaper_label" />

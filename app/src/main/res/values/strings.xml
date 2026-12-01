@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Wallpaper Studio</string>
+    <string name="live_wallpaper_label">Wallpaper Studio Live</string>
+
+    <!-- Bottom navigation -->
+    <string name="tab_home">Ana Sayfa</string>
+    <string name="tab_explore">Keşfet</string>
+    <string name="tab_live">Canlı</string>
+    <string name="tab_favorites">Favoriler</string>
+    <string name="tab_profile">Profil</string>
+
+    <!-- Home -->
+    <string name="search">Ara</string>
+    <string name="artwork_of_day">Günün Sanat Eseri</string>
+    <string name="see_story">Hikâyeyi Gör</string>
+    <string name="explore_modes">Modlar</string>
+    <string name="mode_classic">Klasik</string>
+    <string name="mode_daily_art">Daily Art</string>
+    <string name="mode_live">Canlı</string>
+    <string name="mode_depth">3D Derinlik</string>
+    <string name="for_you">Sana Özel</string>
+    <string name="popular">Popüler</string>
+    <string name="recently_added">Son Eklenenler</string>
+    <string name="auto_change_status">Günlük Duvar Kâğıdı</string>
+    <string name="auto_change_off">Kapalı</string>
+    <string name="auto_change_on">Açık</string>
+
+    <!-- Expandable auto-change status text. WorkManager is deferrable: do not promise exact timing. -->
+    <string name="auto_change_deferrable_hint">Android görev zamanlaması kesin saat garantisi vermez; değişiklikler bazen istenen saatten sonra olabilir.</string>
+
+    <!-- Detail -->
+    <string name="download">İndir</string>
+    <string name="apply">Uygula</string>
+    <string name="add_to_collection">Koleksiyona Ekle</string>
+    <string name="favorite">Favorilere ekle</string>
+    <string name="not_favorite">Favorilerden çıkar</string>
+    <string name="share">Paylaş</string>
+    <string name="resolution">Çözünürlük</string>
+    <string name="file_size">Dosya boyutu</string>
+    <string name="format">Format</string>
+    <string name="category">Kategori</string>
+
+    <!-- Target selection -->
+    <string name="apply_target_title">Duvar kâğıdını nereye uygula?</string>
+    <string name="target_home">Ana ekran</string>
+    <string name="target_lock">Kilit ekranı</string>
+    <string name="target_both">Her ikisi</string>
+
+    <!-- Live -->
+    <string name="live_filter_recommended">Önerilen</string>
+    <string name="live_filter_video">Video</string>
+    <string name="live_filter_animation">Animasyon</string>
+    <string name="live_filter_particle">Parçacık</string>
+    <string name="live_filter_gradient">Gradient</string>
+    <string name="set_live_wallpaper">Canlı duvar kâğıdı olarak ayarla</string>
+    <string name="live_badge">Canlı</string>
+    <string name="fps">FPS</string>
+    <string name="loop">Döngü</string>
+
+    <!-- Empty states -->
+    <string name="favorites_empty_title">Henüz favorin yok</string>
+    <string name="favorites_empty_body">Beğendiğin duvar kâğıtlarını buradan hızlıca bulmak için kalp simgesine dokun.</string>
+    <string name="collections_empty_title">Koleksiyon yok</string>
+    <string name="collections_empty_body">Kendi temalarını oluşturmak için yeni koleksiyon ekle.</string>
+
+    <!-- Licenses & about -->
+    <string name="title_about">Hakkında</string>
+    <string name="title_privacy">Gizlilik</string>
+    <string name="title_licenses">Kaynak ve Lisanslar</string>
+    <string name="daily_art_apply_warning">Bu eserin lisansı doğrulanmadığı için duvar kâğıdı olarak uygulanamaz. Yalnızca galeride görüntülenebilir.</string>
+</resources>

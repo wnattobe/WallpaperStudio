@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        Android 15 (API 35) enforces edge-to-edge for apps targeting 35, which
+        makes statusBarColor/navigationBarColor calls no-ops. This app's themes
+        paint opaque system bars from the active palette and its Scaffold already
+        reserves those insets, so opt out to preserve the existing themed bars
+        instead of letting the wallpaper bleed through them.
+    -->
+    <style name="Theme.WallpaperStudio" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/window_background</item>
+        <item name="android:statusBarColor">@color/window_background</item>
+        <item name="android:navigationBarColor">@color/window_background</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:windowOptOutEdgeToEdgeEnforcement">true</item>
+    </style>
+</resources>

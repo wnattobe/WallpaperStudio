@@ -1,0 +1,2 @@
+28400 u0_a512      20   0 6.8G 254M 115M S 28.5   3.3   0:25.74 com.wallpaperstudio.app
+28400 u0_a512      20   0 6.8G 254M 115M S 29.8   3.3   0:25.82 com.wallpaperstudio.app

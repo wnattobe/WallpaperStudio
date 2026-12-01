@@ -1,0 +1,5 @@
+I/WallpaperStudioQA(19483): diag_canonical enabled=false sources=[] local=[] categories=[] freq=24 strategy=BALANCED wifi=false mobile=true maxBytes=26214400 targetHome=true targetLock=false
+I/WallpaperStudioQA(19483): diag_device powerSave=false online=true wifi=true cellular=false
+W/WallpaperStudioQA(19483): diag_work NONE registered
+I/WallpaperStudioQA(19483): diag_history count=0 recent=[]
+I/WallpaperStudioQA(19483): diag_status stage=IDLE ok=false at=0 provider= item= target= msg=Henüz otomatik değişim çalışmadı.

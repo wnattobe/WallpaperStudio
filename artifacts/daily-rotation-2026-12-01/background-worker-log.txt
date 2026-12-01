@@ -1,0 +1,22 @@
+--------- beginning of main
+I/WallpaperStudioQA(10620): wallpaper_ids home=100 lock=96
+I/WallpaperStudioQA(10620): periodic_probe enqueued delay=10s
+I/RotationPipeline(10620): CONFIG: Ayarlar okundu: Günlük, Dengeli sağlayıcı dağılımı.
+I/RotationPipeline(10620): CONSTRAINTS: Ağ kullanılabilir.
+I/RotationPipeline(10620): SOURCES: Seçili kaynaklar: cleveland, loc
+W/AutoChangeWorker(10620): rotation already running; skipped duplicate trigger
+I/RotationPipeline(10620): source loc: start=0 next=0 pages=0 fresh=0 error=HTTP 403 for https://www.loc.gov/photos/?fo=json&at=results,pagination&c=12&sp=1
+I/RotationPipeline(10620): source cleveland: start=7 next=8 pages=1 fresh=12 error=
+I/RotationPipeline(10620): METADATA: 12 uygun aday bulundu. Başarısız kaynaklar: loc (HTTP 403 for https://www.loc.gov/photos/?fo=json&at=results,pagination&c=12&sp=1)
+I/RotationPipeline(10620): URL: Görsel adresi çözümlendi: cleveland.
+I/RotationPipeline(10620): DOWNLOAD: Görsel indiriliyor: Cleveland.
+I/RotationPipeline(10620): VALIDATE: Görsel doğrulandı: 2543x3400, 3770 KB.
+I/RotationPipeline(10620): APPLY: Duvar kâğıdı uygulanıyor (HOME).
+I/RotationPipeline(10620): SUCCESS: Otomatik değişim başarılı: Two Poplars in the Alpilles near Saint-Rémy · cleveland.
+I/AutoChangeWorker(10620): rotation stage=Başarılı ok=true provider=cleveland item=cleveland:135310 target=HOME msg=Otomatik değişim başarılı: Two Poplars in the Alpilles near Saint-Rémy · cleveland.
+I/WallpaperStudioQA(10620): wallpaper_ids home=101 lock=96
+I/WallpaperStudioQA(10620): diag_canonical enabled=true sources=[cleveland, loc] local=[] categories=[] freq=24 strategy=BALANCED wifi=false mobile=true maxBytes=52428800 targetHome=true targetLock=true
+I/WallpaperStudioQA(10620): diag_device powerSave=false online=true wifi=true cellular=false
+I/WallpaperStudioQA(10620): diag_work id=6f8ef68b-7d3a-4eac-9353-10036c35ff9a state=ENQUEUED attempt=0 tags=[pool=cleveland+loc, com.wallpaperstudio.app.worker.AutoChangeWorker, config_v4:h=24:w=false:p=cleveland+loc] output={}
+I/WallpaperStudioQA(10620): diag_history count=8 recent=[cleveland/135310@1796128848890, cleveland/113202@1796128812896, cleveland/140078@1796128809534, cleveland/128392@1796127956557, cleveland/155665@1796127925250, cleveland/98268@1796127710303, cleveland/150389@1796127703827, cleveland/149112@1796127691128]
+I/WallpaperStudioQA(10620): diag_status stage=SUCCESS ok=true at=1796128848897 provider=cleveland item=cleveland:135310 target=HOME msg=Otomatik değişim başarılı: Two Poplars in the Alpilles near Saint-Rémy · cleveland.

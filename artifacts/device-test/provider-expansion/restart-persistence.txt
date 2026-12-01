@@ -1,0 +1,1 @@
+11-25 07:29:29.871  8596  8638 I WallpaperStudioQA: history_dump static=1 live=0 enabled=true freq=6 pool=[nasa, wallhaven, inaturalist, polyhaven] last=wallhaven

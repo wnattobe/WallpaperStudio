@@ -1,0 +1,5 @@
+  Native Heap    40752    40692       24       12    42732    52284    47956     4327
+           Java Heap:    15252                          34204
+         Native Heap:    40692                          42732
+            Graphics:    60156                          60156
+           TOTAL PSS:   224033            TOTAL RSS:   333796       TOTAL SWAP PSS:       43

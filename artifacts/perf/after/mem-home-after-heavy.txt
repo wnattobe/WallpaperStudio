@@ -1,0 +1,3 @@
+           Java Heap:    18512                          37536
+            Graphics:    91856                          91856
+           TOTAL PSS:   243026            TOTAL RSS:   354364       TOTAL SWAP PSS:       43

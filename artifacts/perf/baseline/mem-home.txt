@@ -1,0 +1,7 @@
+  Native Heap    10917    10872        4       13    12928    20288    19057     1230
+   EGL mtrack    47224    47224        0        0    47224                           
+    GL mtrack      576      576        0        0      576                           
+           Java Heap:    14796                          31144
+         Native Heap:    10872                          12928
+            Graphics:    47800                          47800
+           TOTAL PSS:   169870            TOTAL RSS:   261532       TOTAL SWAP PSS:      115
